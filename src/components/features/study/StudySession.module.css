@@ -1,0 +1,177 @@
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--color-bg-base);
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    padding: 16px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    border-bottom: 1px solid var(--color-bg-base);
+}
+
+.progress {
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.closeBtn {
+    background: none;
+    border: none;
+    color: var(--color-text-sub);
+    cursor: pointer;
+}
+
+.cardContainer {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    perspective: 1000px;
+}
+
+.flashcard {
+    width: 100%;
+    max-width: 400px;
+    height: 100%;
+    max-height: 500px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.flashcard.noTransition {
+    transition: none !important;
+}
+
+.flashcard.flipped {
+    transform: rotateY(180deg);
+}
+
+.front,
+.back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    background: white;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    text-align: center;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.back {
+    transform: rotateY(180deg);
+    background: var(--color-primary-light);
+}
+
+.text {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-text-main);
+    margin-bottom: 20px;
+}
+
+.imageWrapper {
+    width: 100%;
+    flex: 1;
+    background: #000;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    position: relative;
+}
+
+.imageHint {
+    position: absolute;
+    bottom: 10px;
+    left: 0;
+    right: 0;
+    color: white;
+    font-size: 0.8rem;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+    pointer-events: none;
+}
+
+.flipHint {
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+    margin-top: 20px;
+}
+
+.tags {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.tag {
+    font-size: 0.8rem;
+    color: var(--color-primary);
+    background: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+}
+
+.controls {
+    padding: 30px;
+    background: white;
+    border-top: 1px solid var(--color-bg-base);
+}
+
+.flipBtn {
+    width: 100%;
+    padding: 16px;
+    background: var(--color-primary);
+    color: white;
+    border: none;
+    border-radius: var(--radius-full);
+    font-size: 1.1rem;
+    font-weight: 700;
+    box-shadow: 0 4px 12px rgba(0, 188, 212, 0.3);
+    cursor: pointer;
+}
+
+.evaluationGroup {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.evalBtn {
+    padding: 16px;
+    border: none;
+    border-radius: var(--radius-md);
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+
+.evalBtn:active {
+    transform: scale(0.95);
+}
+
+.evalBtn.hard {
+    background: #ffebee;
+    color: #f44336;
+}
+
+.evalBtn.good {
+    background: #e8f5e9;
+    color: #4caf50;
+}

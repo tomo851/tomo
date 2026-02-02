@@ -1,0 +1,60 @@
+:root {
+  /* Color Palette - Light Mode Optimized (Clean & Medical/Academic) */
+  --color-bg-base: #f4f6f9;
+  /* Soft Gray-Blue Background */
+  --color-bg-surface: #ffffff;
+  /* Pure White Surface */
+  --color-bg-glass: rgba(255, 255, 255, 0.7);
+  /* Glassmorphism base */
+
+  --color-primary: #00bcd4;
+  /* Cyan/Medical Blue */
+  --color-primary-light: #e0f7fa;
+  /* Light Cyan for backgrounds */
+
+  --color-secondary: #6200ea;
+  /* Deep Purple for accents */
+  --color-secondary-light: #ede7f6;
+
+  --color-vision-blue: #0288d1;
+  /* For text links/important info */
+
+  --color-text-main: #1a1e21;
+  /* Nearly Black */
+  --color-text-sub: #546e7a;
+  /* Blue Grey */
+  --color-text-muted: #90a4ae;
+  /* Light Grey */
+
+  --color-success: #00c853;
+  --color-error: #ff1744;
+  --color-warning: #ffab00;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+
+  /* Shadows & Glass */
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
+
+  --glass-bg: rgba(255, 255, 255, 0.85);
+  --glass-border: 1px solid rgba(255, 255, 255, 0.5);
+  --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+  --glass-blur: blur(16px);
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Fira Code', monospace;
+}

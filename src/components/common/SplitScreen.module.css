@@ -1,0 +1,64 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.topPane {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    /* Top pane takes remaining space or fixed ratio */
+}
+
+.bottomPane {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    margin: 0;
+    /* Bottom pane sits at bottom */
+    overflow: hidden;
+    min-height: 0;
+}
+
+/* Ratios */
+/* 50-50 */
+.ratio-50-50 .topPane {
+    flex: 1;
+}
+
+.ratio-50-50 .bottomPane {
+    flex: 1;
+}
+
+/* 40-60 (Visual heavy) */
+.ratio-40-60 .topPane {
+    flex: 0.8;
+}
+
+.ratio-40-60 .bottomPane {
+    flex: 1.2;
+}
+
+/* 60-40 (Text heavy) */
+.ratio-60-40 .topPane {
+    flex: 1.5;
+}
+
+.ratio-60-40 .bottomPane {
+    flex: 1;
+}
+
+/* 70-30 (Editor focus) */
+.ratio-70-30 .topPane {
+    flex: 7;
+}
+
+.ratio-70-30 .bottomPane {
+    flex: 3;
+}
